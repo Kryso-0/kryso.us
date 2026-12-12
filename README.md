@@ -1,1 +1,3 @@
-Trying to build a landing page and establish a place for a toml file
+This profile is not longer my main.
+
+You can find current work at /michael8wp
